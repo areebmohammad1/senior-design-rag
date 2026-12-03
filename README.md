@@ -91,7 +91,7 @@ The design addresses economic, security and ethical constraints: zero paid servi
 
 [ABET concerns / ethics statement](Ethics_Statement.md) | [Constraints essay](Constraints_Essay.md)
 
-AI disclosure: ChatGPT assisted with drafting, formatting, consolidation, and proposed test procedures for this report and supporting documents. Team members must verify substantive decisions, estimates and test criteria before adoption.
+**AI disclosure:** ChatGPT assisted with drafting, formatting, consolidation, and proposing test procedures for this report and its supporting documents. The team reviewed and verified the AI-assisted content, including design decisions, effort estimates, and planned test criteria, and takes responsibility for the final documentation.
 
 ## 6. PPT Slideshow
 
