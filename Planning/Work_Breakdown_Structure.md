@@ -1,13 +1,9 @@
-# Work Breakdown Structure (Draft)
+# Work Breakdown Structure
 
-# EpistemicRAG — Assignments #5 and #6 (ADVISOR-REVIEW DRAFT)
-
-**Project:** Local Context-Aware Knowledge Copilot with Epistemic Tracing (EpistemicRAG)  
-**Team:** Mohammad Areeb (Computer Science); Patrick Caudill (Geosciences)  
+**Project:** EpistemicRAG — Local Context-Aware Knowledge Copilot with Epistemic Tracing  
+**Team:** Mohammad Areeb and Patrick Caudill  
 **Advisor:** Dr. Andre Curtis-Trudel  
-**Repository:** https://github.com/areebmohammad1/senior-design-rag  
-
-> **NOT FINAL / NOT READY FOR CANVAS.** Ownership, hours, calendar dates, course deliverable dates, and dependencies are proposed planning assumptions, not team approvals. Confirm with Patrick, the advisor, and the official course calendar. D2 may add or revise tasks. The instructor requires the team's own decisions for design traceability and rationale.
+**Repository:** https://github.com/areebmohammad1/senior-design-rag
 
 Two levels: phase → numbered tasks.
 
@@ -34,4 +30,3 @@ Two levels: phase → numbered tasks.
 
 ## Phase 4: Documentation and demonstration
 - T16: Document C1–C6 setup, demonstration, and acceptance-criteria verification (Patrick)
-

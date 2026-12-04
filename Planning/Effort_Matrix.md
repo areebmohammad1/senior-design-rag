@@ -1,15 +1,11 @@
-# Table 2 — Effort Matrix (Draft)
+# Table 2 — Effort Matrix
 
-# EpistemicRAG — Assignments #5 and #6 (ADVISOR-REVIEW DRAFT)
-
-**Project:** Local Context-Aware Knowledge Copilot with Epistemic Tracing (EpistemicRAG)  
-**Team:** Mohammad Areeb (Computer Science); Patrick Caudill (Geosciences)  
+**Project:** EpistemicRAG — Local Context-Aware Knowledge Copilot with Epistemic Tracing  
+**Team:** Mohammad Areeb and Patrick Caudill  
 **Advisor:** Dr. Andre Curtis-Trudel  
-**Repository:** https://github.com/areebmohammad1/senior-design-rag  
+**Repository:** https://github.com/areebmohammad1/senior-design-rag
 
-> **NOT FINAL / NOT READY FOR CANVAS.** Ownership, hours, calendar dates, course deliverable dates, and dependencies are proposed planning assumptions, not team approvals. Confirm with Patrick, the advisor, and the official course calendar. D2 may add or revise tasks. The instructor requires the team's own decisions for design traceability and rationale.
-
-**Hours are provisional estimates, not timesheets.** Primary owner marked **(P)**. The primary owner has the larger effort allocation on every task.
+**Hours are planned implementation estimates, not actual hours worked.** Primary owner marked **(P)**. The primary owner has the larger effort allocation on every task.
 
 | ID | Task | Areeb hours | Patrick hours | Total | Primary owner |
 |---|---|---:|---:|---:|---|
@@ -31,4 +27,4 @@
 | T16 | Document C1–C6 setup, demonstration, and acceptance-criteria verification | 10 | 19 (P) | 29 | Patrick |
 | **TOTAL** | | **190** | **194** | **384** | |
 
-**Balance:** Areeb 190 h (49.5%); Patrick 194 h (50.5%). Rebalance after each milestone if actual tracked effort differs by >15% from the planned split. Confirm estimated hours with each owner before submission.
+**Balance:** Areeb 190 h (49.5%); Patrick 194 h (50.5%). Rebalance after each milestone if actual tracked effort differs by >15% from the planned split.

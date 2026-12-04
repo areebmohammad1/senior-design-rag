@@ -1,13 +1,9 @@
-# Task List — Assignment #5 (Draft)
+# Task List — Assignment #5
 
-# EpistemicRAG — Assignments #5 and #6 (ADVISOR-REVIEW DRAFT)
-
-**Project:** Local Context-Aware Knowledge Copilot with Epistemic Tracing (EpistemicRAG)  
-**Team:** Mohammad Areeb (Computer Science); Patrick Caudill (Geosciences)  
+**Project:** EpistemicRAG — Local Context-Aware Knowledge Copilot with Epistemic Tracing  
+**Team:** Mohammad Areeb and Patrick Caudill  
 **Advisor:** Dr. Andre Curtis-Trudel  
-**Repository:** https://github.com/areebmohammad1/senior-design-rag  
-
-> **NOT FINAL / NOT READY FOR CANVAS.** Ownership, hours, calendar dates, course deliverable dates, and dependencies are proposed planning assumptions, not team approvals. Confirm with Patrick, the advisor, and the official course calendar. D2 may add or revise tasks. The instructor requires the team's own decisions for design traceability and rationale.
+**Repository:** https://github.com/areebmohammad1/senior-design-rag
 
 T1. Specify C1 User Interface (UI) interaction and citation inspection behavior. Owner: Mohammad Areeb.
 T2. Specify C2 Orchestration & Session Manager configuration, logging, and error flow. Owner: Mohammad Areeb.
