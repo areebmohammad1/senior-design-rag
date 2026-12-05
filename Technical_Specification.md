@@ -2,11 +2,19 @@
 
 **EpistemicRAG | Mohammad Areeb and Patrick Caudill | Advisor: Dr. Andre Curtis-Trudel**
 
-Version 0.1 — December 2, 2026 — consolidated draft for team confirmation; AI-assisted formatting and consolidation. No implementation or test execution claimed.
+## Version and change log
 
-Traces to Requirements Document v0.1.
+| Version | Date | Change | Author |
+|---|---|---|---|
+| 0.1 | 2026-12-02 | Consolidated D0–D2 and requirements-to-test mappings | EpistemicRAG team |
+| 1.0 | 2026-12-04 | Formalized documentation for Assignment 9; retained IDs and approved priorities | EpistemicRAG team |
 
-## Architecture
+AI assistance supported drafting, consolidation and formatting. Implementation and test execution are scheduled for spring 2027.
+
+
+Traces to Requirements Document v1.0 ([source](Requirements_Document.md)).
+
+## Architecture summary
  EpistemicRAG lets a researcher upload local documents, ask questions through a browser on `127.0.0.1`, retrieve relevant chunks from a local vector store, and generate answers using a local Ollama model with traceable citations. D0 established the six-component architecture. D1 detailed C3 ingestion, C4 epistemic provenance, and C5 vector storage, including their data entities, algorithms, and interfaces. D2 completes C1 browser UI, C2 orchestration, C6 inference, and supporting session, configuration, and logging functions; it adds failure paths, traceability, rationale, and peer-review actions.
 
 
@@ -27,7 +35,18 @@ D1 remains authoritative for C3, C4, C5 and the persistent entities **Document, 
 | **Logging** | Local diagnostic events stored in `logs/copilot_error.log`; no full documents, prompts, or secrets | Record operation ID, timestamp, status, and error code; log local Ollama failures while excluding sensitive content | `log_event(operation, status, error_code)`; `LOG_WRITE_FAILED` |
 | **Notifications** | No persistent data | In-app progress, success, warning, and error messages through C1; no email/push service | `display_status(request_id, status, message)`; `UI_UNAVAILABLE` |
 
-**Example browser-facing query contract (proposed):**
+### Browser API endpoints
+
+| Method and path | Input | Output | Error behavior |
+|---|---|---|---|
+| POST /api/documents | Local file upload | Ingestion status and chunk count | INVALID_FILE or INGESTION_FAILED |
+| POST /api/query | JSON query and retrieval options | Answer, status and citations | INVALID_QUERY, INVALID_CONFIG or GENERATION_FAILED |
+| GET /api/status | Local status request | Service availability and request status | SERVICE_UNAVAILABLE |
+| POST /api/generate (Ollama, local) | Formatted prompt and generation options | Local generated token stream | ERR_LOCAL_ENGINE_UNAVAILABLE or timeout |
+
+Protected browser requests require a valid local session; unauthorized requests are rejected. Browser traffic stays on loopback.
+
+**Example browser-facing query contract:**
 
 ```json
 {"query":"What does the document conclude?","top_k":4,"similarity_threshold":0.65}
@@ -59,7 +78,7 @@ D1 remains authoritative for C3, C4, C5 and the persistent entities **Document, 
 
 Components C3, C5, and C4 communicate through in-process Python methods, preserving D0 interfaces I2–I5. C4 communicates with the local Ollama daemon through I6. All data remains on the local workstation.
 
-### 5.1 Methods and Parameters
+### Internal methods and parameters
 
 | Interface / Method | Inputs (Type, Requirement, Range) | Outputs | Errors |
 | :--- | :--- | :--- | :--- |
@@ -77,7 +96,7 @@ Components C3, C5, and C4 communicate through in-process Python methods, preserv
 - `top_score`: highest retrieved similarity (unitless), or `null` when no matches exist.
 - `status`: `success` or `low_confidence`; operational failures raise the listed error codes.
 
-### 5.2 Example Request and Response (I5)
+### Example request and response (I5)
 
 **Request:**
 
@@ -114,7 +133,7 @@ Components C3, C5, and C4 communicate through in-process Python methods, preserv
 ---
 
 
-D1 internal threshold range 0.40–0.85 is retained for calibration; D2 configuration allows 0–1 generally. Proposed reconciliation: enforce D1 range for query overrides pending team confirmation.
+D1 internal threshold range 0.40–0.85 is retained for calibration; D2 configuration allows 0–1 generally. The query override contract uses the D1 range; the general configuration validator retains the D2 range.
 
 ## Technology stack
 
@@ -165,4 +184,4 @@ CON-01 excludes paid APIs; CON-02 excludes remote storage; CON-03 requires evide
 | CON-04 | Prefer CPU-local quantized inference over cloud acceleration. | C6 | Designed | TC-045 |
 
 ## Advisor review
-No review of these consolidated documents confirmed. Presentation feedback remains pending; see [record](Presentation/Advisor_Feedback.md).
+The faculty advisor is Dr. Andre Curtis-Trudel. A review of these consolidated documents has not been recorded; therefore no advisor-driven changes or review date are claimed. The November 23 meeting was postponed due to travel delays. See [advisor record](Advisor_Record.md) and [presentation feedback record](Presentation/Advisor_Feedback.md). D2 separately records peer-review-driven evaluation clarifications; these are not attributed to the advisor.
